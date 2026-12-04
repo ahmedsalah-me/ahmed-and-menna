@@ -34,7 +34,7 @@ img{user-select:none;-webkit-user-drag:none;pointer-events:none}
 .s{position:absolute;height:auto;opacity:0;will-change:transform,opacity}
 @keyframes leave{to{opacity:0}}
 @keyframes basein{from{opacity:0}to{opacity:1}}
-.f.on .a-stamp,.f.on .a-write,.f.on .a-btn{animation:rise 1.1s var(--d) cubic-bezier(.22,.61,.36,1) both}
+.f.on .a-stamp,.f.on .a-write,.f.on .a-btn,.f.on .a-cal{animation:rise 1.1s var(--d) cubic-bezier(.22,.61,.36,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .f.on .a-rule{animation:rule 1.3s var(--d) cubic-bezier(.22,.61,.36,1) both}
 @keyframes rule{from{opacity:0;clip-path:inset(0 50% 0 50%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
@@ -58,9 +58,9 @@ img{user-select:none;-webkit-user-drag:none;pointer-events:none}
 #hint{position:absolute;left:0;right:0;bottom:8.5%;text-align:center;z-index:11;pointer-events:none;color:#561B30;font-style:italic;font-size:clamp(14px,2.2vh,20px);letter-spacing:.04em;opacity:0;animation:hin 1s 5.4s both,hp 2.6s 6.4s ease-in-out infinite}
 #hint span{background:rgba(247,242,233,.9);padding:.55em 1.2em;border-radius:99px;box-shadow:0 2px 10px rgba(0,0,0,.14)}
 @keyframes hin{to{opacity:1}}@keyframes hp{50%{transform:translateY(-3px)}}
-#map{position:absolute;z-index:12;display:none;border-radius:14px}
+#map,#cal{position:absolute;z-index:12;display:none;border-radius:14px}
 #snd{position:absolute;right:3.6%;top:4.3%;z-index:13;width:34px;height:34px;border-radius:50%;border:1.5px solid #561B30;background:rgba(247,242,233,.9);color:#561B30;font-size:15px;display:none;align-items:center;justify-content:center;cursor:pointer}
-#again{position:absolute;left:50%;transform:translateX(-50%);bottom:4.6%;z-index:12;display:none;font-style:italic;color:#561B30;font-size:clamp(13px,1.9vh,17px);background:none;border:0;text-decoration:underline;cursor:pointer;opacity:0;animation:hin .6s 4s both}
+#again{position:absolute;left:50%;transform:translateX(-50%);bottom:.45%;z-index:12;display:none;font-style:italic;color:#561B30;font-size:clamp(11px,1.5vh,14px);background:none;border:0;text-decoration:underline;cursor:pointer;opacity:0;animation:hin .6s 4s both}
 @media (prefers-reduced-motion:reduce){.f.on .s{animation:none!important;opacity:1}.f.out{animation:none}}
 </style>
 </head>
@@ -95,13 +95,14 @@ img{user-select:none;-webkit-user-drag:none;pointer-events:none}
 <img class="s a-write" src="f2_t_5.webp" alt="" style="left:9.375%;top:84.449%;width:86.303%;--d:2.96s;">
 <img class="s a-stamp" src="f2_t_6.webp" alt="" style="left:53.723%;top:92.522%;width:43.152%;--d:3.16s;">
 </section>
-<section class="f" aria-label="Saturday 26 December 2026, 7:00 PM, Le Ciel Hotel"><img class="base" src="f3_base.jpg" alt="">
+<section class="f" aria-label="Saturday 26 December 2026, 7:00 PM, Le Ciel Hotel, La Terrasse Hall"><img class="base" src="f3_base.jpg" alt="">
 <img class="s a-pop" src="f3_venue.jpg" alt="" style="left:3.457%;top:5.952%;width:93.085%;--d:0.30s;mix-blend-mode:multiply;">
 <img class="s a-rule" src="f3_t_0.webp" alt="" style="left:2.061%;top:2.195%;width:95.745%;--d:0.40s;">
 <img class="s a-write" src="f3_t_1.webp" alt="" style="left:32.779%;top:54.055%;width:35.771%;--d:2.01s;">
 <img class="s a-stamp" src="f3_t_2.webp" alt="" style="left:2.726%;top:59.859%;width:94.947%;--d:2.29s;">
 <img class="s a-rule" src="f3_t_3.webp" alt="" style="left:2.194%;top:73.772%;width:95.545%;--d:2.54s;">
 <img class="s a-stamp" src="f3_t_4.webp" alt="" style="left:9.043%;top:76.190%;width:82.779%;--d:2.68s;">
+<img class="s a-stamp" src="f3_hall.webp" alt="" style="left:30.185%;top:82.950%;width:39.630%;--d:2.85s;">
 <img class="s a-btn" src="f3_t_5.webp" alt="" style="left:25.532%;top:85.900%;width:49.136%;--d:2.99s;">
 </section>
 <section class="f" aria-label="Your presence is the only gift we need."><img class="base" src="paper.jpg" alt="">
@@ -134,9 +135,11 @@ img{user-select:none;-webkit-user-drag:none;pointer-events:none}
 <img class="s a-fadeup" src="f6_hearts.webp" alt="" style="left:7.447%;top:38.802%;width:85.372%;--d:2.90s;">
 <img class="s a-stamp" src="f6_t_0.webp" alt="" style="left:5.186%;top:9.561%;width:89.428%;--d:0.71s;">
 <img class="s a-rule" src="f6_t_1.webp" alt="" style="left:2.992%;top:82.887%;width:93.949%;--d:2.80s;">
-<img class="s a-stamp" src="f6_t_2.webp" alt="" style="left:12.301%;top:87.351%;width:75.399%;--d:2.97s;">
+<img class="s a-stamp" src="f6_t_2.webp" alt="" style="left:12.301%;top:85.000%;width:75.399%;--d:2.97s;">
+<img class="s a-cal" src="f6_cal.webp" alt="" style="left:23.426%;top:89.600%;width:53.148%;--d:3.30s;">
 </section>
-<a id="map" style="left:25.53%;top:85.90%;width:49.14%;height:7.70%" href="https://maps.app.goo.gl/WntQTP6qnFRXjbNc8" target="_blank" rel="noopener" aria-label="Open Le Ciel Hotel in Maps"></a>
+<a id="map" style="left:25.53%;top:85.90%;width:49.14%;height:7.70%" href="https://maps.app.goo.gl/WntQTP6qnFRXjbNc8" target="_blank" rel="noopener" aria-label="Open La Terrasse Hall, Le Ciel Hotel in Maps"></a>
+<a id="cal" style="left:23.43%;top:89.60%;width:53.15%;height:5.18%" href="wedding.ics" aria-label="Add the wedding to your calendar"></a>
 <div id="hint"><span>Tap to open</span></div>
 <button id="snd" aria-label="Music on or off">&#9835;</button>
 <button id="again">Watch again</button>
@@ -147,7 +150,8 @@ img{user-select:none;-webkit-user-drag:none;pointer-events:none}
 var SONG='song.mp3';            /* set to 'song.mp3' when the file is added */
 var DUR=[0, 9000, 9500, 8000, 9500, 0];
 var fs=[].slice.call(document.querySelectorAll('.f')),n=fs.length,cur=0,started=false,t0=0,raf=0,busy=false;
-var $=function(i){return document.getElementById(i)},bars=$('bars'),hint=$('hint'),map=$('map'),snd=$('snd'),au=$('au'),again=$('again'),card=$('card');
+var $=function(i){return document.getElementById(i)},bars=$('bars'),hint=$('hint'),map=$('map'),snd=$('snd'),au=$('au'),again=$('again'),cal=$('cal'),card=$('card');
+if(/Android/i.test(navigator.userAgent)){cal.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ahmed+%26+Menna%27s+Wedding&dates=20261226T170000Z/20261226T220000Z&location=La+Terrasse+Hall%2C+Le+Ciel+Hotel&details=We+can%27t+wait+to+celebrate+with+you.%0AMap%3A+https%3A%2F%2Fmaps.app.goo.gl%2FWntQTP6qnFRXjbNc8';cal.target='_blank';cal.rel='noopener'}
 for(var i=0;i<n;i++){var e=document.createElement('i');e.innerHTML='<b></b>';bars.appendChild(e)}
 var fills=[].slice.call(bars.querySelectorAll('b'));
 function paint(p){fills.forEach(function(b,i){b.style.width=(i<cur?100:i>cur?0:Math.round(p*100))+'%'})}
@@ -155,14 +159,14 @@ function tick(now){var d=DUR[cur];if(!d){paint(1);return}
   var p=Math.min(1,(now-t0)/d);paint(p);if(p>=1){go(cur+1);return}raf=requestAnimationFrame(tick)}
 function go(k){if(busy||k<0||k>=n||k===cur)return;busy=true;cancelAnimationFrame(raf);
   var a=fs[cur],b=fs[k];a.classList.add('out');b.classList.add('on');cur=k;
-  map.style.display='none';again.style.display=cur===n-1?'block':'none';
-  setTimeout(function(){a.classList.remove('out','on');busy=false;if(cur===2)map.style.display='block'},920);
+  map.style.display='none';cal.style.display='none';again.style.display=cur===n-1?'block':'none';
+  setTimeout(function(){a.classList.remove('out','on');busy=false;if(cur===2)map.style.display='block';if(cur===n-1)cal.style.display='block'},920);
   t0=performance.now();paint(0);raf=requestAnimationFrame(tick)}
 function start(){started=true;hint.style.display='none';
   if(SONG){au.src=SONG;au.play().then(function(){snd.style.display='flex'}).catch(function(){snd.style.display='flex';snd.style.opacity=.5})}
   go(1)}
 card.addEventListener('click',function(ev){
-  if(ev.target===map||ev.target===snd||ev.target===again)return;
+  if(ev.target===map||ev.target===cal||ev.target===snd||ev.target===again)return;
   if(!started){start();return}
   var r=card.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width;
   if(x<0.3)go(cur-1);else go(cur+1)});

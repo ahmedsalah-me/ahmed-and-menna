@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ahmed and Menna//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ahmed-and-menna-20261226@ahmedsalah-me.github.io
+DTSTAMP:20261204T220000Z
+DTSTART:20261226T170000Z
+DTEND:20261226T220000Z
+SUMMARY:Ahmed & Menna's Wedding
+LOCATION:La Terrasse Hall\, Le Ciel Hotel
+DESCRIPTION:We can't wait to celebrate with you.\nMap: https://maps.app.go
+ o.gl/WntQTP6qnFRXjbNc8\nInvitation: https://ahmedsalah-me.github.io/ahmed
+ -and-menna/
+URL:https://ahmedsalah-me.github.io/ahmed-and-menna/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ahmed & Menna's Wedding is tomorrow
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ahmed & Menna's Wedding tonight at 7:00 PM
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
